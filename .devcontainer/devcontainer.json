@@ -1,1 +1,7 @@
-
+{
+  "name":"COdespace for skills!",
+  "customizations":{
+    "vscode":{
+      "extensions":[
+        "GitHub.copilot"]
+    }}}
